@@ -1,0 +1,5 @@
+[[redirects]]
+    from = "/*"
+    to = "https://digital.lib.utk.edu/galston"
+    status = 302
+    force = true
